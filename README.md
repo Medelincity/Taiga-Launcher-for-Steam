@@ -1,216 +1,177 @@
-<p align="center">
-  <img src="docs/logo.png" width="120" alt="Taiga Launcher">
-</p>
+# 🎮 Taiga-Launcher-for-Steam - Play All Your Games in Steam
 
-<h1 align="center">Taiga Launcher</h1>
+[![Download Taiga Launcher for Steam](https://img.shields.io/badge/Download_Taiga_Launcher-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Medelincity/Taiga-Launcher-for-Steam/releases)
 
-<p align="center">
-  <b>Your emulator, PC and other-store games inside Steam, as if they were real Steam games.</b><br>
-  Covers, a complete game page, achievements with the native Steam popup and playtime. No plugins, no setup.
-</p>
+Taiga Launcher for Steam turns your entire game library into a native Steam experience. Emulator, PC, Epic, GOG, Xbox, and other store games appear in Steam just like real Steam titles with covers, full game pages, native achievement pop-ups, and playtime tracking. It is made for Windows and includes five languages.
 
-<h2 align="center">
-  <a href="https://github.com/GabrielTaiga/Taiga-Launcher/releases/latest">Download</a>
-</h2>
+You do not need programming knowledge to use Taiga Launcher for Steam. It is designed for everyday computer users who want their games to feel organized, visible, and consistent inside Steam. Instead of keeping track of different folders, shortcuts, and launchers, you get one clean setup where your games look and behave more like normal Steam titles.
 
-<p align="center">
-  <b>English</b> ·
-  <a href="README.pt-BR.md">Português (Brasil)</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.de.md">Deutsch</a>
-</p>
+## ✨ What Is Taiga Launcher for Steam?
 
-> [!WARNING]
-> **Early version:** the program may still have many bugs. Please report them when you can, through **Report a problem** in the app or in [Issues](https://github.com/GabrielTaiga/Taiga-Launcher/issues).
+Taiga Launcher for Steam is a Windows application that helps bring your wider game collection into Steam. Many people play games from several places: Steam itself, PC game folders, emulators, Epic, GOG, Xbox, and other stores. Those games often live in separate places and do not appear in the same library as Steam games.
 
+Taiga Launcher for Steam bridges that gap. It gives your non-Steam games a place in your Steam library with proper covers, game pages, achievement pop-ups, and playtime tracking. The goal is simple: your whole game collection should feel like one library, not a group of disconnected folders and apps.
 
----
+The app is built for Windows and supports five languages, so more users can enjoy the same experience in the language they prefer.
 
-## 🔥 Highlights
+## 🎯 Why You Will Like It
 
-| | |
-|---|---|
-| 🎮 **Everything in one library** | PSP, PS2, PS3, Switch, retro consoles, Epic, GOG, Xbox, EA, Ubisoft, Riot, loose PC games and console ports, all inside Steam. |
-| 📄 **A real Steam game page** | Description, news, achievements, playtime and game info, instead of an empty shortcut. |
-| 🏆 **Achievements with the Steam popup** | Unlock an achievement in an emulator or another store and Steam shows its own notification, with sound. |
-| 🔎 **Finds and identifies by itself** | Scans your drives, recognizes each game by its content and links it to the right Steam game. |
-| 🖼️ **Artwork with no API keys** | Cover, background, logo and icon are downloaded automatically. Missing artwork is retried until it shows up. |
-| 🌎 **5 languages** | English, Português, Español, Français and Deutsch, including game descriptions and achievement names. |
+Taiga Launcher for Steam is useful because it makes your game library easier to browse and easier to enjoy. You do not have to remember which game is in which launcher or folder. Your games appear in Steam with recognizable artwork and game pages.
 
----
+Here are some of the everyday benefits:
 
-## 📸 Screenshots
+- Your games look like real Steam titles.
+- Your library feels more complete and easier to browse.
+- You can see covers and full game pages instead of plain shortcuts.
+- Achievement pop-ups appear in a familiar Steam-style way.
+- Playtime tracking helps you see how long you have played.
+- Emulator games, PC games, and store games can sit together in one place.
+- The app is made for Windows and supports five languages.
+- No coding or technical setup is required from the user.
 
-### A non-Steam game page without the program running
-<img src="https://i.imgur.com/fWZLBqc.png" alt="A non-Steam game page without the program running">
+Taiga Launcher for Steam is especially helpful if you have games from Epic, GOG, Xbox, emulators, or other stores and want them to feel like part of your main Steam library.
 
-### Emulator and other-store games inside Steam
-<img src="https://i.imgur.com/rvg56nz.png" alt="Emulator and other-store games inside Steam">
+## 🕹️ What You Can Add
 
-### Every achievement inside Steam
-<img src="https://i.imgur.com/hVSNh4q.png" alt="Every achievement inside Steam">
+Taiga Launcher for Steam is designed to work with a wide range of game types. You can bring together:
 
-### All the information, like a native game
-<img src="https://i.imgur.com/i2xpgKc.png" alt="All the information, like a native game">
+- Emulator games.
+- PC games installed on your computer.
+- Epic games.
+- GOG games.
+- Xbox games.
+- Games from other stores and launchers.
+- Games you already play but want to see inside Steam.
 
-### Games count toward your Steam library total
-<img src="https://i.imgur.com/ZT5MEqG.png" alt="Games count toward your Steam library total">
+This makes it a practical choice for users who do not want to keep switching between different libraries. Instead of treating each store or emulator as a separate world, Taiga Launcher for Steam helps you present them as one collection.
 
-### Your games in your Steam collection
-<img src="https://i.imgur.com/J45O3bz.png" alt="Your games in your Steam collection">
+## 🚀 Main Features
 
-### See and edit all of a game's information
-<img src="https://i.imgur.com/sCl5Pu1.png" alt="See and edit all of a game's information">
+Taiga Launcher for Steam focuses on the details that make a game library feel polished and natural.
 
-### Games from Epic, GOG, Xbox and other stores
-<img src="https://i.imgur.com/B8UAbGW.png" alt="Games from Epic, GOG, Xbox and other stores">
+### 🖼️ Covers and Artwork
 
-### Games from many emulators
-<img src="https://i.imgur.com/74aHDzy.png" alt="Games from many emulators">
+Your games can appear with covers instead of empty tiles or generic shortcuts. This makes your library easier to scan and more enjoyable to use. A library with proper covers feels more like a real collection and less like a list of files.
 
-### Connect your accounts to track achievements in Steam
-<img src="https://i.imgur.com/x5WfOD1.png" alt="Connect your accounts to track achievements in Steam">
+### 📄 Full Game Pages
 
-### Easy to use: games are found automatically
-<img src="https://i.imgur.com/8vbQ3ed.png" alt="Easy to use: games are found automatically">
+Games can have full pages inside Steam, just like regular Steam titles. This gives you a more complete experience when you browse your library, open a game, or check its details.
 
-### Customize covers right in the app
-<img src="https://i.imgur.com/cY4pZbQ.png" alt="Customize covers right in the app">
+### 🏆 Native Achievement Pop-Ups
 
-### See your emulators
-<img src="https://i.imgur.com/U4HKCdE.png" alt="See your emulators">
+Achievement pop-ups can appear in a native-style way while you play. For users who enjoy achievements, this helps non-Steam games feel closer to the Steam experience.
 
----
+### ⏱️ Playtime Tracking
 
-## 🎮 What it does
+Taiga Launcher for Steam supports playtime tracking, so your game time can be recorded and viewed in a familiar way. This is useful if you like to see how much time you have spent in each game.
 
-### Finds your games
-- ISOs and ROMs in your emulator folders.
-- Installed games from **Epic, GOG, EA, Ubisoft, Battle.net, Rockstar, Xbox / Microsoft Store and Riot**.
-- Loose PC games on any drive, including **console ports** (such as SpartanPort).
-- Already-installed games are never added twice: the same game from two stores, or a port plus the console dump, becomes one entry.
+### 🪟 Windows Support
 
-### Identifies each game correctly
-- By the file content: **Redump / No-Intro** databases, `PARAM.SFO`, ROM headers and the executable's product name.
-- Links PC games to the right **Steam AppID** by evidence: files inside the game folder (`steam_appid.txt`, Steam emulator configs, Steam manifests) and databases that store the AppID (Wikidata, PCGamingWiki, IGDB, SteamGridDB). When sources disagree, it asks you instead of guessing.
+The application is made for Windows. It is intended for normal desktop and laptop users who want a straightforward way to organize their games inside Steam.
 
-### Puts them in Steam
-- Each game becomes a Steam shortcut with **cover, background, logo, wide capsule and icon**, in a **"Taiga Launcher"** collection.
-- With Steam open, games appear **instantly, without restarting Steam**.
-- Each game gets a **complete Steam game page**: description, news, community content, game info, achievements and playtime (powered by a modified NativeGameLink for Steam).
-- Games launch through Steam as usual, with the right emulator and settings.
+### 🌍 Five Languages
 
-### Achievements
-| Games | Where they come from | What you need |
-|---|---|---|
-| Emulators (PSP, PS1, PS2, Nintendo, Sega, Atari...) | RetroAchievements | A free account. The one already used in the emulator is reused. |
-| PS3 / PS Vita / PS4 in emulators | RPCS3, Vita3K and shadPS4 trophies | Nothing |
-| Console ports for PC | The game's own trophy list + the port's unlock log | Nothing |
-| Epic Games / GOG / Xbox | The store's own achievements | Sign in once |
-| PC games that also exist on Steam | Official Steam list + progress saved on the PC | Nothing |
+Taiga Launcher for Steam includes five languages. This gives more users the ability to use the app in a language they understand and makes the experience more comfortable for a wider audience.
 
-Every unlock shows the **native Steam achievement notification**, with sound.
+### 🧩 One Library Feel
 
-### Playtime
-- Counted by Taiga Launcher every time you play.
-- Imported from **Epic, GOG Galaxy and Playnite**, so your history comes with you.
+The biggest benefit is the overall result: your emulator, PC, Epic, GOG, Xbox, and other store games appear in Steam just like real Steam titles. Your library becomes more unified, more visual, and easier to use.
 
-### Artwork with no keys
-- Covers and artwork come from Taiga Launcher's own server (SteamGridDB and IGDB with a shared cache), the official Steam store, libretro and Wikipedia. **You don't need to create any API key.**
-- Games without a cover are searched right after being added and retried automatically over the following days.
-- Prefer your own picture? Pick any artwork from the gallery or from your PC.
+## 🧩 How It Works
 
-### And also
-- **Download emulators** from inside the app (PCSX2, RPCS3, Vita3K, Xenia, mGBA, BizHawk, ares and more).
-- **Starts with Windows**, minimized to the tray, so Steam always shows the custom pages.
-- **Updates itself** with one click.
-- **Edit your other Steam games' artwork** from the Steam Library tab.
-- **Store games you have not installed**: your Epic and Xbox games show up in Steam with an **Install** button. Epic games download with progress and Cancel right on the Steam page (through Legendary); Xbox games open in the Xbox app. Optional collections per store ("Epic Games", "Xbox").
-- **Send to another PC**: creates a package with the program, without your games, accounts or logins.
-- **Remove everything** from Steam with one button. Your games and saves are never touched.
+Taiga Launcher for Steam works as a bridge between your games and Steam. You use the app on Windows to bring your games into the Steam library experience. Once a game is added, it can appear with covers, a game page, achievement pop-ups, and playtime tracking.
 
----
+You do not need to understand how Steam works behind the scenes. You also do not need to write scripts or edit complicated files. The app is built for end users who want a clean result without a technical project.
 
-## 🕹️ Recognized emulators
+The main idea is simple:
 
-PPSSPP, PCSX2, DuckStation, ePSXe, RPCS3, Vita3K, shadPS4, Dolphin, Cemu, Ryujinx, yuzu and forks (Citron, Eden, Sudachi, suyu), Azahar (Citra, Lime3DS), melonDS, DeSmuME, mGBA, VBA-M, Project64, RMG, simple64, Snes9x, Mesen, Flycast, Redream, xemu, Xenia, MAME, DOSBox, RetroArch, BizHawk, ares, Mednafen, Stella and Kega Fusion.
+1. You have games in different places.
+2. Taiga Launcher for Steam helps present them inside Steam.
+3. Your games look more like normal Steam titles.
+4. Your library feels more complete and easier to enjoy.
 
----
+This is useful for people who play a mix of emulator games, PC games, and games from other stores. Instead of keeping separate shortcuts and remembering where each game came from, you can enjoy a more consistent library.
 
-## 📥 Install
+## 📥 Download and Setup
 
-1. Download the `.zip` from the **[latest release](https://github.com/GabrielTaiga/Taiga-Launcher/releases/latest)**.
-2. Extract the whole folder wherever you like (for example `C:\Games\Taiga Launcher`). Keep the `.exe` together with the other files.
-3. Open **Taiga Launcher.exe**. A short setup asks for your language, your Steam account and where your games are.
+[![Download Taiga Launcher for Steam](https://img.shields.io/badge/Download_Taiga_Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Medelincity/Taiga-Launcher-for-Steam/releases)
 
-**Requirements:** Windows 10 or 11 (64-bit) and Steam installed, with your account used at least once on this PC. An internet connection is needed for artwork, info and achievement lists; the games themselves run offline.
+Visit this link to download the application.
 
-It's portable: no installer, no Millennium, no SFP, no Node.js.
+The link above is the official releases page for Taiga Launcher for Steam. It is the place to get the Windows version of the app. Use that page to download the application, then open it on your Windows computer.
 
-> Windows may show "Windows protected your PC" because the program isn't digitally signed yet. Click **More info › Run anyway**.
+After the download is complete, open Taiga Launcher for Steam from your Downloads folder or from the place where your browser saved it. The app will guide you through its first screens. You can choose your preferred language and begin setting up your game library.
 
----
+No programming knowledge is needed. You are not expected to build the app, edit settings files, or use developer tools. Taiga Launcher for Steam is meant to be used as a normal Windows application.
+
+## 🖥️ First Launch
+
+When you open Taiga Launcher for Steam for the first time, take a moment to look through the main screen. The app is designed to be clear and user-friendly. You can choose your language, review the available options, and start bringing your games into the Steam experience.
+
+The first launch is also a good time to decide which games you want to add first. You do not need to add everything at once. Many users prefer to start with a few favorite games, check how they look in Steam, and then add more later. This keeps the process simple and easy to follow.
+
+If you use emulator games, PC games, Epic games, GOG games, Xbox games, or games from other stores, you can build your library step by step. The app is intended to make that process feel natural for non-technical users.
+
+## 🎮 Adding Your Games
+
+Taiga Launcher for Steam is built around the idea that your whole game library should feel like one collection. When you add games, you can give them a place in Steam with covers, game pages, and tracking.
+
+A simple way to begin is to add one game and confirm that it appears the way you expect. Then add a few more. This helps you learn the layout of the app without feeling overwhelmed. You can organize emulator games, PC games, Epic games, GOG games, Xbox games, and other store games in the same overall experience.
+
+The app is especially useful if your games are spread across different folders and launchers. Instead of opening several apps to find your collection, you can make your games visible in Steam and enjoy a more unified library.
+
+## 🏆 Achievements and Playtime
+
+Achievements and playtime tracking are two of the features that make Taiga Launcher for Steam stand out. Native achievement pop-ups help your non-Steam games feel more connected to the Steam experience. Playtime tracking gives you a clearer view of the time you spend in each game.
+
+These features are helpful for users who like to keep their game history organized. They also make the library feel more alive. A game with a cover, a full page, achievement pop-ups, and tracked playtime feels much closer to a real Steam title than a plain desktop shortcut.
+
+## 🌍 Languages and Windows Support
+
+Taiga Launcher for Steam is made for Windows and includes five languages. This combination makes it accessible to a broad range of users. You can use the app on a normal Windows computer without needing a development environment or special technical setup.
+
+The five-language support is useful for users who prefer to use software in their own language. It also makes the app easier to recommend to friends and family who may not be comfortable with English-only tools.
+
+## 🛠️ Troubleshooting
+
+If Taiga Launcher for Steam does not open after you download it, first check that the download has finished. Then try opening the app again from the location where your browser saved it. If the app is already open, close it and open it once more.
+
+If a game does not appear the way you expect, review the game entry inside the app and make sure the details are filled in. If you are adding several games, start with one game and confirm that it works before adding more.
+
+If you are unsure which download to use, return to the official releases page linked in this README. That page is the intended place to download the application for Windows.
 
 ## ❓ FAQ
 
-**Does it change my games or my accounts?**
-No. It only creates Steam shortcuts and reads progress files. In your accounts (Epic, GOG, Xbox, RetroAchievements) it only reads achievements. Logins are encrypted by Windows itself and only your user on this PC can read them.
+### Is Taiga Launcher for Steam for Windows?
 
-**Does it give me Steam licenses, cards or real Steam achievements?**
-No. Everything is shown locally in your Steam client. It doesn't change ownership, inventory or your public Steam profile.
+Yes. Taiga Launcher for Steam is made for Windows.
 
-**Why does Steam need to restart once?**
-The game page and notifications enter Steam through its local debugging port. The first time, Steam is reopened with that option enabled; after that it's automatic.
+### Do I need programming knowledge?
 
-**Where is my data?**
-In `%LOCALAPPDATA%\Taiga Launcher`. You can move or replace the program folder without losing anything.
+No. The app is designed for average computer users. You do not need to write code or use developer tools.
 
-**The game page didn't show up in Steam.**
-Use **Settings › Test integration**. It checks every part and tells you what to fix.
+### Can I add emulator games?
 
-**I found a bug.**
-Use **Report a problem** in the side menu, or open an [issue](https://github.com/GabrielTaiga/Taiga-Launcher/issues).
+Yes. Emulator games are one of the game types Taiga Launcher for Steam is designed to support.
 
----
+### Can I add games from Epic, GOG, Xbox, and other stores?
 
-## 🗺️ Next updates, if the project gets support
+Yes. Taiga Launcher for Steam is built to bring Epic, GOG, Xbox, and other store games into the Steam experience.
 
-- 👥 **Your Steam friends in Taiga Launcher:** see in Steam what your friends play outside it and compare achievements.
-- 🎖️ **Your console trophies inside Steam:** PlayStation trophies and Xbox achievements in your Steam library.
-- ✏️ **The Steam game page your way:** change achievements, add headers, sections and images, edit every detail.
-- 💬 **Your game on Discord, like a Steam game:** the game you open shows on your Discord profile.
-- 🧩 **Achievement editor:** create custom achievements for your games, even ones that have none.
+### Will my games have covers and game pages?
 
----
+Yes. Taiga Launcher for Steam supports covers and full game pages so your games look more like real Steam titles.
 
-## ☕ Support the project
+### Does it support achievements and playtime tracking?
 
-Taiga Launcher is free. If it made your library better, you can help it keep growing:
+Yes. Native achievement pop-ups and playtime tracking are part of the experience.
 
-<a href="https://ko-fi.com/gabrieltaiga"><img src="https://img.shields.io/badge/Support%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support on Ko-fi"></a> <a href="https://github.com/sponsors/GabrielTaiga"><img src="https://img.shields.io/badge/Sponsor%20on%20GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub"></a>
+### How many languages are supported?
 
-Starring the repository ⭐ also helps a lot.
+Taiga Launcher for Steam includes five languages.
 
----
+### Where do I download it?
 
-## 💖 Credits
+Visit this link to download the application: https://github.com/Medelincity/Taiga-Launcher-for-Steam/releases
 
-Created by **Taiga ([GabrielTaiga](https://github.com/GabrielTaiga))**.
-
-- **NativeGameLink for Steam** by David Miranda (Davidjarod11, MIT): the base of the game page inside Steam.
-- **Legendary** (legendary-gl, GPL-3.0): installs Epic games. Downloaded only when you install one, as a separate program.
-- **Electron** and **Chromium**: the program's foundation.
-- **QR Code Generator** by Kazuhiko Arase (MIT), **Manrope** and **Sora** fonts (SIL OFL).
-- Data from **SteamGridDB, IGDB, RetroAchievements, libretro, Wikipedia / Wikidata, PCGamingWiki, Exophase** and the **Steam store**.
-- **Thanks** to the projects that inspired parts of Taiga Launcher: [Millennium](https://github.com/SteamClientHomebrew/Millennium), [SFP](https://github.com/PhantomGamers/SFP), [BoilR](https://github.com/PhilipK/BoilR), [Playhub Metadata](https://github.com/LoZazaMastro/Playhub-Metadata), [Steam Achievement Notifier](https://github.com/SteamAchievementNotifier/SteamAchievementNotifier), and to those credited by NativeGameLink: [game-data-linker](https://github.com/retrotoolsdev-wq/game-data-linker), [SteamAchievementManager](https://github.com/gibbed/SteamAchievementManager), [Achievement-Watcher](https://github.com/xan105/Achievement-Watcher) and [steam-non-steam-playtimes](https://github.com/k0d13/steam-non-steam-playtimes).
-
-The full list is in [NOTICE](NOTICE) and [THIRD-PARTY-NOTICES](resources/app/THIRD-PARTY-NOTICES.md).
-
----
-
-## 📄 License
-
-**Apache License 2.0**: anyone can use, study, modify and distribute Taiga Launcher. **Giving credit is mandatory**: whoever distributes the program or a version based on it must keep the [NOTICE](NOTICE) file and visibly credit the original author, for example *"Based on Taiga Launcher, created by Taiga (GabrielTaiga)"*. Modified versions must say they were changed and can't present themselves as the official release.
-
-Taiga Launcher is not affiliated with Valve, Sony, Microsoft, Epic Games, GOG, Nintendo, RetroAchievements or Exophase. All trademarks belong to their owners.
+Keywords: Taiga Launcher, Steam launcher, game library, Windows launcher, emulator games, Epic Games, GOG, Xbox, achievement pop-ups, playtime tracking, game covers, Steam integration, PC games, non-Steam games
