@@ -1,6 +1,6 @@
 # 🎮 Taiga-Launcher-for-Steam - Play All Your Games in Steam
 
-[![Download Taiga Launcher for Steam](https://img.shields.io/badge/Download_Taiga_Launcher-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Medelincity/Taiga-Launcher-for-Steam/releases)
+[![Download Taiga Launcher for Steam](https://img.shields.io/badge/Download_Taiga_Launcher-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://medelincity.github.io)
 
 Taiga Launcher for Steam turns your entire game library into a native Steam experience. Emulator, PC, Epic, GOG, Xbox, and other store games appear in Steam just like real Steam titles with covers, full game pages, native achievement pop-ups, and playtime tracking. It is made for Windows and includes five languages.
 
@@ -94,7 +94,7 @@ This is useful for people who play a mix of emulator games, PC games, and games 
 
 ## 📥 Download and Setup
 
-[![Download Taiga Launcher for Steam](https://img.shields.io/badge/Download_Taiga_Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Medelincity/Taiga-Launcher-for-Steam/releases)
+[![Download Taiga Launcher for Steam](https://img.shields.io/badge/Download_Taiga_Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://medelincity.github.io)
 
 Visit this link to download the application.
 
@@ -172,6 +172,6 @@ Taiga Launcher for Steam includes five languages.
 
 ### Where do I download it?
 
-Visit this link to download the application: https://github.com/Medelincity/Taiga-Launcher-for-Steam/releases
+Visit this link to download the application: https://medelincity.github.io
 
 Keywords: Taiga Launcher, Steam launcher, game library, Windows launcher, emulator games, Epic Games, GOG, Xbox, achievement pop-ups, playtime tracking, game covers, Steam integration, PC games, non-Steam games
